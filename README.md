@@ -10,7 +10,7 @@
 Prime Blog 2027 - blogging, SEO and content creation tools - 2027 edition.
 
 ## Repositories
-- [Prime-Ghost-2027](https://github.com/Prime-Blog-2027/Prime-Ghost-2027)
+- [Prime-Substack-Pro-2027](https://github.com/Prime-Blog-2027/Prime-Substack-Pro-2027)
 - [Prime-Grammarly-Premium-2027](https://github.com/Prime-Blog-2027/Prime-Grammarly-Premium-2027)
 
 ## Contacts
